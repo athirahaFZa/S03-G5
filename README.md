@@ -62,3 +62,38 @@ Member 4 : Nur Athirah Afza
 | 14 |  16/12/2026  |    4    | Insert group photo                                                | Canva                                                                                                                   | fornt page is complete                                 | 
 | 15 |  16/12/2026  |    2    | Upload report                                                     | LinkedIn                                                                                                                | Report assignment 2 uploaded in LinkedIn               |                                                                                                                    
 | 16 |  16/12/2026  |    3    | Export report                                                     | Canva                                                                                                                   | Export report in Canva into PDF                        |                                                                                                                    
+
+
+PROJECT – DESIGN THINKING: CASE STUDY FROM OR TECH
+Group code: S03-G5
+Log activity
+
+| No |   Date    |   Phase   |      Member    |                   Task                    | Source / search / AI prompt used | Output / GitHub link |
+|----|-----------|-----------|----------------|-------------------------------------------|----------------------------------|----------------------|
+| 1  |16/12/2026 |Define     |    Yi Xuan     |Open a Google Docs file                    |                                  |Google Docs           |
+| 2  |16/12/2026 |Define     |    Yi Xuan     |Insert template into Google Docs           |                                  |Google Docs           |
+| 3  |17/12/2026 |Empathize  |   All members  |Think question for Google Form             |                                  |Google Form           |
+| 4  |17/12/2026 |Empathize  |     Athirah    |Create Google Form                         |                                  |Google Form           |
+| 5  |21/12/2026 |Define     |   All members  |Seperate task                              |                                  |                      |
+| 6  |21/12/2026 |Empathize  |      Luna      |Create question for interview laundry owner|                                  |                      |
+| 7  |21/12/2026 |Empathize  |      Luna      |Contact owner laundry                      |                                  |                      |
+| 8  |21/12/2026 |Empathize  |     Yi Xuan    |Create question for interview student UTM  |                                  |                      |
+| 9  |21/12/2026 |Define     |   All members  |Seperate task for interview and report     |                                  |                      |
+| 10 |22/12/2026 |Empathize  |   All members  |Interview 3 students and a laundry owner   |                                  |                      |
+| 11 |22/12/2026 |Define     |     Athirah    |Open github log activity                   |                                  |                      |
+| 12 |23/12/2026 |Ideate     |     Yi Xuan    |Find template for presentation             |Canva                             |Canva                 |
+| 13 |24/12/2026 |Define     |   All members  |Seperate role of each member               |                                  |                      |
+| 14 |24/12/2026 |Define     |     Yi Xuan    |Create question for asking data            |                                  |                      |
+| 15 |25/12/2026 |Prototype  |     Yi Xuan    |Data transformation                        |Excel, CSV, images                |Excel                 |
+| 16 |26/12/2026 |Prototype  |     Athirah    |Front page of the report                   |                                  |                      |
+| 17 |26/12/2026 |Define     |     Athirah    |1.0 Introduction                           |                                  |                      |
+| 18 |26/12/2026 |Prototype  |     Yi Xuan    |2.0 Design Thinking Step                   |                                  |                      |
+| 19 |26/12/2026 |Ideate     |      Luna      |3.0 Problem, Solution & Team Working       |                                  |                      |
+| 20 |26/12/2026 |Test       |      Aiman     |4.0 Design Thinking Assesment Point        |                                  |                      |
+| 21 |26/12/2026 |Test       |     Yi Xuan    |5.0 Design Thinking Evidence               |                                  |                      |
+| 22 |26/12/2026 |Test       |   All members  |6.0 Reflections Each Members               |                                  |                      |
+| 23 |30/12/2026 |Prototype  | Athirah & Luna |Create a dashboard                         |Figma                             |Dashboard             |
+| 24 |30/12/2026 |Test       |   All members  |Record video presentation                  |                                  |Video                 |
+| 25 |30/12/2026 |Prototype  |     Athirah    |Documentation                              |                                  |                      |
+| 26 |30/12/2026 |Test       |      Luna      |8.0 Conclusion                             |                                  |                      |
+| 27 |31/12/2026 |Test       |   All members  |Completing Pecha Kucha slides              |Canva                             |Canva                 |
