@@ -33,3 +33,32 @@ Member 4 : Nur Athirah Afza
 | 22 | 21/11/2026   |    3    | Draft caption academic writing post                               | LinkedIn                                              | Caption for LinkedIn post                     |
 | 23 | 21/11/2026   |    4    | Post academic writing report                                      | LinkedIn                                              | Posted teh report in LinkedIn                 |
 | 24 | 21/11/2026   |    1    | Submit academic wiritng github link and linkedin link             | https://drshahizan.github.io/scst1133/                | Complete the submission                       |
+
+
+ASSIGNMENT 2 – INDUSTRY TALK 2: ORTECH
+Group code: S03-G5
+Log activity
+
+Member 1 : Muhammad Aiman Hakimi
+Member 2 : Luna Kharisma
+Member 3 : Ng Yi Xuan
+Member 4 : Nur Athirah Afza
+
+| No |    Date      | Member  |                           Task                                    |                                           Source / search / AI prompt used                                              |                 Output / GitHub link                   |
+|----|--------------|---------|-------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------|
+| 1  |  11/12/2026  |    4    | Choose canva template for the report                              | Canva                                                                                                                   | Members can write the report in the template           |
+| 2  |  11/12/2026  |  2,3,4  | Design the front page of the report                               | Canva                                                                                                                   | The front page is nearly done                          |
+| 3  |  11/12/2026  |    2    | Listing all the steps to handle a data engineering project        | Canva                                                                                                                   | The steps to handle a project                          |
+| 4  |  11/12/2026  |    2    | Write individual reflection                                       | Canva                                                                                                                   | Individual reflection                                  |
+| 5  |  11/12/2026  |    2    | Insert photo taken during the industry talk                       | Canva, camera                                                                                                           | Photo of the guest speaker                             |
+| 6  |  12/12/2026  |    3    | Write explaination about ORTECH                                   | Canva, https://ortech.com.my                                                                                            | Search information about ORTECH                        |
+| 7  |  12/12/2026  |    3    | Insert photo taken during industry talk                           | Canva                                                                                                                   | Prove of participate                                   |
+| 8  |  12/12/2026  |    3    | Write individual reflection                                       | Canva                                                                                                                   | Individual reflection of the talk                      |
+| 9  |  12/12/2026  |    2    | Designing some part of the report                                 | Canva                                                                                                                   | Graphics, creativity of the report                     |
+| 10 |  13/12/2026  |    4    | Write the individual reflection                                   | Canva                                                                                                                   | Individual reflection is done                          |
+| 11 |  13/12/2026  |    4    | Write an explanation about what project management is             | Canva, https://github.com/athirahaFZa/S03-G5/blob/main/ortech-utm.from-business-problems-to-data-solutions.20261124.pdf | Define project management                              |
+| 12 |  13/12/2026  |    4    | Insert some photos taken during industry talk                     | Canva                                                                                                                   | The photo can be proof of involvement in industry talk |
+| 13 |  15/12/2026  | 1,2,3,4 | Take a group photo                                                | Camera                                                                                                                  | Group photo is taken to be insert in front page        |
+| 14 |  16/12/2026  |    4    | Insert group photo                                                | Canva                                                                                                                   | fornt page is complete                                 | 
+| 15 |  16/12/2026  |    2    | Upload report                                                     | LinkedIn                                                                                                                | Report assignment 2 uploaded in LinkedIn               |                                                                                                                    
+| 16 |  16/12/2026  |    3    | Export report                                                     | Canva                                                                                                                   | Export report in Canva into PDF                        |                                                                                                                    
